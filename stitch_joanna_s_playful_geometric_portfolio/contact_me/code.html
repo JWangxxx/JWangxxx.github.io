@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Joanna - Contact Me</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#111c2d",
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-highest": "#d8e3fb",
+                        "outline-variant": "#cbc3d7",
+                        "on-tertiary-fixed": "#261a00",
+                        "surface-tint": "#6d3bd7",
+                        "tertiary": "#765700",
+                        "on-primary-fixed-variant": "#5516be",
+                        "on-background": "#111c2d",
+                        "error": "#ba1a1a",
+                        "primary": "#6b38d4",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#d0bcff",
+                        "outline": "#7b7486",
+                        "secondary": "#a43073",
+                        "inverse-surface": "#263143",
+                        "secondary-fixed": "#ffd8e7",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary-fixed-variant": "#85145a",
+                        "tertiary-container": "#956e00",
+                        "on-secondary-container": "#76014e",
+                        "surface-variant": "#d8e3fb",
+                        "secondary-fixed-dim": "#ffafd3",
+                        "surface-container": "#e7eeff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "tertiary-fixed-dim": "#f9bd22",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed": "#ffdf9f",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#dee8ff",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-dim": "#cfdaf2",
+                        "on-primary-fixed": "#23005c",
+                        "secondary-container": "#fc79bd",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5c4300",
+                        "background": "#f9f9ff",
+                        "surface": "#f9f9ff",
+                        "on-tertiary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#3d0026",
+                        "primary-container": "#8455ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "24px",
+                        "container-max": "1152px",
+                        "section-gap": "96px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Outfit"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-xl": ["Outfit"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "headline-xl-mobile": ["Outfit"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Outfit"],
+                        "headline-md": ["Outfit"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "500" }],
+                        "headline-xl": ["61px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-xl-mobile": ["40px", { "lineHeight": "1.1", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-sm": ["31px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-md": ["39px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .crt-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(20, 30, 20, 0.1);
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0;
+            animation: crt-flicker 0.15s infinite alternate;
+        }
+        
+        .crt-scanlines {
+            background: linear-gradient(
+                to bottom,
+                rgba(255,255,255,0),
+                rgba(255,255,255,0) 50%,
+                rgba(0,0,0,0.1) 50%,
+                rgba(0,0,0,0.1)
+            );
+            background-size: 100% 4px;
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+        }
+
+        @keyframes crt-flicker {
+            0% { opacity: 0.9; }
+            100% { opacity: 1; }
+        }
+
+        .crt-power-on {
+            animation: crt-turn-on 0.8s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+        }
+
+        @keyframes crt-turn-on {
+            0% { transform: scale(1, 0.001) translate3d(0, 0, 0); filter: brightness(10); opacity: 1; }
+            40% { transform: scale(1, 0.001) translate3d(0, 0, 0); filter: brightness(10); opacity: 1; }
+            100% { transform: scale(1, 1) translate3d(0, 0, 0); filter: brightness(1); opacity: 0; display: none; }
+        }
+
+        .pop-shadow {
+            box-shadow: 4px 4px 0px #1E293B;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .pop-shadow:hover {
+            box-shadow: 6px 6px 0px #1E293B;
+            transform: translate(-2px, -2px);
+        }
+        .pop-shadow:active {
+            box-shadow: 2px 2px 0px #1E293B;
+            transform: translate(2px, 2px);
+        }
+        
+        .blob {
+            position: absolute;
+            filter: blur(40px);
+            z-index: -1;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen relative overflow-x-hidden selection:bg-secondary selection:text-on-secondary">
+<!-- CRT Loader Overlay -->
+<div class="fixed inset-0 z-[10000] bg-surface-container-lowest flex items-center justify-center crt-power-on pointer-events-none" id="crt-loader">
+<div class="crt-overlay"><div class="crt-scanlines"></div></div>
+</div>
+<!-- Background Blobs -->
+<div class="blob bg-primary-fixed w-[300px] h-[300px] rounded-full top-[-100px] left-[-50px]"></div>
+<div class="blob bg-secondary-fixed w-[400px] h-[400px] rounded-full bottom-[10%] right-[-100px]"></div>
+<div class="blob bg-tertiary-fixed w-[250px] h-[250px] rounded-full top-[40%] left-[20%]"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-6 right-6 z-50 flex items-center gap-stack-md px-6 py-2 max-w-fit bg-surface-container-lowest border-2 border-on-surface rounded-full shadow-[4px_4px_0px_#111c2d] hover:shadow-[6px_6px_0px_#111c2d] active:shadow-[2px_2px_0px_#111c2d] transition-all duration-300">
+<div class="font-headline-sm text-headline-sm font-black text-on-surface border-2 border-on-surface px-3 py-1 rounded-xl shadow-[4px_4px_0px_#111c2d]">J</div>
+<div class="hidden md:flex gap-4">
+<a class="text-on-surface font-bold font-label-md text-label-md hover:text-secondary hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Home</a>
+<a class="text-on-surface font-bold font-label-md text-label-md hover:text-secondary hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">About</a>
+<a class="text-on-surface font-bold font-label-md text-label-md hover:text-secondary hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Portfolio</a>
+<a class="text-secondary font-bold underline decoration-[4px] underline-offset-4 font-label-md text-label-md hover:text-secondary hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary border-2 border-on-surface px-4 py-2 rounded-full font-label-md text-label-md pop-shadow ml-4">
+            Let's Talk
+        </button>
+</nav>
+<!-- Main Content -->
+<main class="w-full max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-32 pb-section-gap min-h-[calc(100vh-120px)] flex flex-col items-center justify-center relative">
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 w-full max-w-4xl relative z-10">
+<!-- Avatar Header (Spans 12) -->
+<div class="col-span-1 md:col-span-12 flex flex-col items-center mb-8">
+<div class="w-32 h-32 rounded-full border-4 border-on-surface bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMTgiIGZpbGw9IiNlOWRkZmYiIHN0cm9rZT0iIzExMWMyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+')] bg-repeat flex items-center justify-center pop-shadow mb-6">
+<span class="font-headline-xl text-headline-xl text-on-surface font-black">J</span>
+</div>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-center mb-4">Let's build something wild.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant text-center max-w-xl">Drop me a line or find me on the digital playground.</p>
+</div>
+<!-- Contact Methods (Bento Cells) -->
+<div class="col-span-1 md:col-span-4 bg-surface-container-lowest border-2 border-on-surface rounded-xl p-6 pop-shadow flex flex-col items-center justify-center gap-4 hover:bg-surface-container transition-colors">
+<div class="w-16 h-16 rounded-full bg-secondary-container border-2 border-on-surface flex items-center justify-center pop-shadow">
+<span class="material-symbols-outlined text-3xl text-on-secondary-container" data-icon="forum">forum</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-center">WeChat</h3>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full border border-outline-variant">@joanna_design</span>
+</div>
+<div class="col-span-1 md:col-span-4 bg-surface-container-lowest border-2 border-on-surface rounded-xl p-6 pop-shadow flex flex-col items-center justify-center gap-4 hover:bg-surface-container transition-colors">
+<div class="w-16 h-16 rounded-full bg-primary-container border-2 border-on-surface flex items-center justify-center pop-shadow">
+<span class="material-symbols-outlined text-3xl text-on-primary-container" data-icon="code">code</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-center">GitHub</h3>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full border border-outline-variant">github.com/joanna</span>
+</div>
+<div class="col-span-1 md:col-span-4 bg-surface-container-lowest border-2 border-on-surface rounded-xl p-6 pop-shadow flex flex-col items-center justify-center gap-4 hover:bg-surface-container transition-colors">
+<div class="w-16 h-16 rounded-full bg-tertiary-container border-2 border-on-surface flex items-center justify-center pop-shadow">
+<span class="material-symbols-outlined text-3xl text-on-tertiary-container" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-center">Xiaohongshu</h3>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full border border-outline-variant">ID: 8847291</span>
+</div>
+<!-- Main CTA (Spans 12) -->
+<div class="col-span-1 md:col-span-12 flex justify-center mt-8">
+<button class="bg-primary text-on-primary border-2 border-on-surface px-8 py-4 rounded-full font-headline-sm text-headline-sm pop-shadow flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+                    hello@joanna.design
+                </button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-stack-lg border-t-2 border-on-surface bg-surface-container-low">
+<div class="font-headline-md text-headline-md font-black text-primary">J</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© 2024 Joanna — Crafted with joy and geometry.</p>
+<div class="flex gap-4">
+<a class="font-body-md text-body-md text-on-surface hover:text-secondary transition-colors duration-200 active:scale-95 duration-150" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-secondary transition-colors duration-200 active:scale-95 duration-150" href="#">WeChat</a>
+<a class="font-body-md text-body-md text-on-surface hover:text-secondary transition-colors duration-200 active:scale-95 duration-150" href="#">Xiaohongshu</a>
+</div>
+</footer>
+<script>
+        // Clean up CRT loader after animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const loader = document.getElementById('crt-loader');
+            setTimeout(() => {
+                if(loader) {
+                    loader.remove();
+                }
+            }, 850);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Joanna - About Me</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#111c2d",
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-highest": "#d8e3fb",
+                        "outline-variant": "#cbc3d7",
+                        "on-tertiary-fixed": "#261a00",
+                        "surface-tint": "#6d3bd7",
+                        "tertiary": "#765700",
+                        "on-primary-fixed-variant": "#5516be",
+                        "on-background": "#111c2d",
+                        "error": "#ba1a1a",
+                        "primary": "#6b38d4",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#d0bcff",
+                        "outline": "#7b7486",
+                        "secondary": "#a43073",
+                        "inverse-surface": "#263143",
+                        "secondary-fixed": "#ffd8e7",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary-fixed-variant": "#85145a",
+                        "tertiary-container": "#956e00",
+                        "on-secondary-container": "#76014e",
+                        "surface-variant": "#d8e3fb",
+                        "secondary-fixed-dim": "#ffafd3",
+                        "surface-container": "#e7eeff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "tertiary-fixed-dim": "#f9bd22",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed": "#ffdf9f",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#dee8ff",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-dim": "#cfdaf2",
+                        "on-primary-fixed": "#23005c",
+                        "secondary-container": "#fc79bd",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5c4300",
+                        "background": "#f9f9ff",
+                        "surface": "#f9f9ff",
+                        "on-tertiary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#3d0026",
+                        "primary-container": "#8455ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "24px",
+                        "container-max": "1152px",
+                        "section-gap": "96px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Outfit"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-xl": ["Outfit"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "headline-xl-mobile": ["Outfit"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Outfit"],
+                        "headline-md": ["Outfit"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "500" }],
+                        "headline-xl": ["61px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-xl-mobile": ["40px", { "lineHeight": "1.1", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-sm": ["31px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-md": ["39px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom Abstract CSS Patterns (No base64/SVG URIs) */
+        .pattern-stripes {
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(17, 28, 45, 0.05) 10px, rgba(17, 28, 45, 0.05) 20px);
+        }
+        .pattern-dots {
+            background-image: radial-gradient(rgba(17, 28, 45, 0.1) 2px, transparent 2px);
+            background-size: 20px 20px;
+        }
+
+        /* Pop Shadow Utilities for custom elements */
+        .pop-shadow-solid {
+            box-shadow: 4px 4px 0px #111c2d;
+        }
+        .pop-shadow-solid-hover:hover {
+            box-shadow: 6px 6px 0px #111c2d;
+            transform: translate(-2px, -2px);
+        }
+        .pop-shadow-solid-active:active {
+            box-shadow: 2px 2px 0px #111c2d;
+            transform: translate(2px, 2px);
+        }
+
+        /* CRT Loader Styles */
+        #crt-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #f9f9ff;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+        }
+        .crt-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+            background-size: 100% 4px, 6px 100%;
+            pointer-events: none;
+            z-index: 10;
+        }
+        .crt-content {
+            font-family: 'Outfit', sans-serif;
+            font-size: 8vw;
+            font-weight: 900;
+            color: #111c2d;
+            animation: textFlicker 0.15s infinite;
+        }
+        @keyframes textFlicker {
+            0% { opacity: 0.9; transform: translate(1px, 1px); }
+            50% { opacity: 0.8; transform: translate(-1px, -1px); }
+            100% { opacity: 1; transform: translate(0, 0); }
+        }
+        .loader-hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- CRT Loader -->
+<div id="crt-loader">
+<div class="crt-overlay"></div>
+<div class="crt-content">LOADING...</div>
+</div>
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-6 right-6 z-50 flex items-center gap-stack-md px-6 py-2 max-w-fit rounded-full border-2 border-on-surface dark:border-outline-variant bg-surface-container-lowest dark:bg-inverse-surface shadow-[4px_4px_0px_#111c2d] hover:shadow-[6px_6px_0px_#111c2d] active:shadow-[2px_2px_0px_#111c2d] transition-all duration-300 hidden md:flex">
+<div class="font-headline-sm text-headline-sm font-black text-on-surface dark:text-inverse-on-surface border-2 border-on-surface dark:border-outline-variant px-3 py-1 rounded-xl shadow-[4px_4px_0px_#111c2d] mr-4">
+            J
+        </div>
+<ul class="flex items-center gap-6 font-label-md text-label-md">
+<li>
+<a class="text-on-surface dark:text-inverse-on-surface font-bold hover:text-secondary dark:hover:text-secondary-fixed hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Home</a>
+</li>
+<li>
+<a class="text-secondary dark:text-secondary-fixed font-bold underline decoration-[4px] underline-offset-4 hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">About</a>
+</li>
+<li>
+<a class="text-on-surface dark:text-inverse-on-surface font-bold hover:text-secondary dark:hover:text-secondary-fixed hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Portfolio</a>
+</li>
+<li>
+<a class="text-on-surface dark:text-inverse-on-surface font-bold hover:text-secondary dark:hover:text-secondary-fixed hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Contact</a>
+</li>
+</ul>
+<button class="ml-4 bg-primary text-on-primary font-label-md text-label-md px-6 py-2 rounded-full border-2 border-on-surface pop-shadow-solid pop-shadow-solid-hover pop-shadow-solid-active transition-all font-bold">
+            Let's Talk
+        </button>
+</nav>
+<!-- Main Content -->
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto overflow-hidden">
+<!-- Hero / Abstract Self Representation -->
+<section class="mb-section-gap flex flex-col md:flex-row items-center gap-stack-lg relative">
+<div class="w-full md:w-1/2 relative z-10">
+<h1 class="font-headline-xl text-headline-xl mb-6 leading-tight">
+                    Shaping <br/>
+<span class="text-primary relative inline-block">
+                        Ideas
+                        <span class="absolute bottom-1 left-0 w-full h-[8px] bg-secondary-fixed -z-10"></span>
+</span> <br/>
+                    Into Form.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                    I am Joanna. A designer obsessed with the intersection of stable grids and wild, geometric joy. This is my journey in shapes and systems.
+                </p>
+</div>
+<!-- Abstract Geometric Composition (Replacing Photo) -->
+<div class="w-full md:w-1/2 h-[500px] relative flex items-center justify-center pattern-dots border-2 border-on-surface rounded-xl bg-surface-container-highest pop-shadow-solid">
+<!-- Shape 1 -->
+<div class="absolute w-64 h-64 bg-primary rounded-full mix-blend-multiply opacity-90 border-2 border-on-surface pop-shadow-solid transform -translate-x-12 translate-y-12 animate-pulse"></div>
+<!-- Shape 2 -->
+<div class="absolute w-56 h-56 bg-secondary rounded-lg rotate-12 mix-blend-multiply opacity-90 border-2 border-on-surface pop-shadow-solid transform translate-x-12 -translate-y-12 hover:rotate-45 transition-transform duration-500"></div>
+<!-- Shape 3 -->
+<div class="absolute w-32 h-32 bg-tertiary-fixed rounded-full border-4 border-on-surface z-20 flex items-center justify-center pop-shadow-solid">
+<span class="font-headline-lg text-headline-lg font-black text-on-surface">J</span>
+</div>
+</div>
+</section>
+<!-- Bento Grid Story Layout -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-stack-lg mb-section-gap">
+<!-- Bento Item 1: Philosophy (Spans 8 cols) -->
+<div class="md:col-span-8 bg-surface-container-lowest border-2 border-on-surface rounded-xl p-8 pop-shadow-solid pattern-stripes relative overflow-hidden group">
+<div class="absolute inset-0 bg-surface-container-lowest/80 transition-opacity group-hover:opacity-60"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 bg-tertiary rounded-lg border-2 border-on-surface flex items-center justify-center mb-6 pop-shadow-solid">
+<span class="material-symbols-outlined text-on-tertiary" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-4">Philosophy</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Design is not just making things look pretty. It's about structuring chaos. I believe in a "stable grid, wild decoration" approach. Strong foundational architecture allows for expressive, tactile, and unapologetically bold moments that resonate with users on a visceral level.
+                    </p>
+</div>
+</div>
+<!-- Bento Item 2: Core Focus (Spans 4 cols) -->
+<div class="md:col-span-4 bg-primary text-on-primary border-2 border-on-surface rounded-xl p-8 pop-shadow-solid flex flex-col justify-between hover:-translate-y-2 transition-transform duration-300">
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">Focus</h3>
+<ul class="space-y-4 mt-6">
+<li class="flex items-center gap-3 font-body-md text-body-md border-b-2 border-on-primary/20 pb-2">
+<span class="material-symbols-outlined">category</span> Design Systems
+                        </li>
+<li class="flex items-center gap-3 font-body-md text-body-md border-b-2 border-on-primary/20 pb-2">
+<span class="material-symbols-outlined">touch_app</span> Micro-Interactions
+                        </li>
+<li class="flex items-center gap-3 font-body-md text-body-md">
+<span class="material-symbols-outlined">brush</span> Visual Identity
+                        </li>
+</ul>
+</div>
+<div class="w-16 h-16 bg-on-primary rounded-full mt-8 self-end border-2 border-on-surface flex items-center justify-center pop-shadow-solid">
+<span class="material-symbols-outlined text-primary">star</span>
+</div>
+</div>
+<!-- Bento Item 3: Timeline Snippet (Spans 12 cols) -->
+<div class="md:col-span-12 bg-secondary-fixed border-2 border-on-surface rounded-xl p-8 pop-shadow-solid">
+<h2 class="font-headline-lg text-headline-lg mb-8 text-on-surface">The Trajectory</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Connecting Line -->
+<div class="hidden md:block absolute top-6 left-0 w-full h-1 bg-on-surface"></div>
+<!-- Milestone 1 -->
+<div class="relative z-10 pt-4 md:pt-0">
+<div class="w-4 h-4 bg-primary border-2 border-on-surface rounded-full absolute -left-2 top-1.5 md:left-auto md:top-5 md:mx-auto"></div>
+<div class="pl-6 md:pl-0 md:mt-12">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider block mb-1">2018 - The Spark</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Architecture Degree</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Learning how spaces flow and structures stand. The foundation of grid thinking.</p>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="relative z-10 pt-4 md:pt-0">
+<div class="w-4 h-4 bg-tertiary border-2 border-on-surface rounded-full absolute -left-2 top-1.5 md:left-auto md:top-5 md:mx-auto"></div>
+<div class="pl-6 md:pl-0 md:mt-12">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider block mb-1">2021 - The Pivot</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Digital Transition</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Moving from physical bricks to digital pixels. Applying structural logic to UI.</p>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="relative z-10 pt-4 md:pt-0">
+<div class="w-4 h-4 bg-secondary border-2 border-on-surface rounded-full absolute -left-2 top-1.5 md:left-auto md:top-5 md:mx-auto"></div>
+<div class="pl-6 md:pl-0 md:mt-12">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider block mb-1">Present - The Sandbox</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Independent Designer</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Crafting bold, geometric identities for startups that want to stand out.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full bg-surface-container-low dark:bg-surface-dim border-t-2 border-on-surface dark:border-outline-variant py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-stack-lg">
+<div class="flex flex-col items-center md:items-start">
+<span class="font-headline-md text-headline-md font-black text-primary dark:text-primary-fixed mb-2">J</span>
+<p class="font-body-md text-body-md dark:text-on-surface-variant text-center md:text-left">
+                © 2024 Joanna — Crafted with joy and geometry.
+            </p>
+</div>
+<ul class="flex items-center gap-6 font-body-md text-body-md dark:text-on-surface-variant">
+<li>
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 active:scale-95 duration-150 inline-block" href="#">GitHub</a>
+</li>
+<li>
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 active:scale-95 duration-150 inline-block" href="#">WeChat</a>
+</li>
+<li>
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 active:scale-95 duration-150 inline-block" href="#">Xiaohongshu</a>
+</li>
+</ul>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+        // CRT Loader Logic
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const loader = document.getElementById('crt-loader');
+                loader.classList.add('loader-hidden');
+            }, 800); // Artificial delay to show the effect
+        });
+    </script>
+</body></html>

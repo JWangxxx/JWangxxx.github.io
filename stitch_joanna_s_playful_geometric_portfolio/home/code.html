@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Joanna's Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#111c2d",
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-highest": "#d8e3fb",
+                        "outline-variant": "#cbc3d7",
+                        "on-tertiary-fixed": "#261a00",
+                        "surface-tint": "#6d3bd7",
+                        "tertiary": "#765700",
+                        "on-primary-fixed-variant": "#5516be",
+                        "on-background": "#111c2d",
+                        "error": "#ba1a1a",
+                        "primary": "#6b38d4",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#d0bcff",
+                        "outline": "#7b7486",
+                        "secondary": "#a43073",
+                        "inverse-surface": "#263143",
+                        "secondary-fixed": "#ffd8e7",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary-fixed-variant": "#85145a",
+                        "tertiary-container": "#956e00",
+                        "on-secondary-container": "#76014e",
+                        "surface-variant": "#d8e3fb",
+                        "secondary-fixed-dim": "#ffafd3",
+                        "surface-container": "#e7eeff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "tertiary-fixed-dim": "#f9bd22",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed": "#ffdf9f",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#dee8ff",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-dim": "#cfdaf2",
+                        "on-primary-fixed": "#23005c",
+                        "secondary-container": "#fc79bd",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5c4300",
+                        "background": "#f9f9ff",
+                        "surface": "#f9f9ff",
+                        "on-tertiary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#3d0026",
+                        "primary-container": "#8455ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "24px",
+                        "container-max": "1152px",
+                        "section-gap": "96px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Outfit"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-xl": ["Outfit"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "headline-xl-mobile": ["Outfit"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Outfit"],
+                        "headline-md": ["Outfit"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "500" }],
+                        "headline-xl": ["61px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-xl-mobile": ["40px", { "lineHeight": "1.1", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-sm": ["31px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-md": ["39px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .crt-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 20, 0, 0.05);
+            pointer-events: none;
+            z-index: 9999;
+            overflow: hidden;
+            animation: crtPowerOff 0.8s ease-in forwards;
+        }
+        
+        .crt-overlay::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        @keyframes crtPowerOff {
+            0% { transform: scale(1, 0.8) translate3d(0, 0, 0); opacity: 1; }
+            10% { transform: scale(1, 0.8) translate3d(0, 100%, 0); opacity: 0; }
+            100% { opacity: 0; display: none; visibility: hidden; }
+        }
+
+        .dot-grid {
+            background-image: radial-gradient(#1E293B 2px, transparent 2px);
+            background-size: 20px 20px;
+        }
+        
+        .blob-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            animation: morph 8s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
+            67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
+        }
+    </style>
+</head>
+<body class="bg-surface-bright min-h-screen font-body-md text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- CRT Loader Overlay -->
+<div class="crt-overlay" id="crtLoader"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-6 right-6 z-50 flex items-center gap-stack-md px-6 py-2 max-w-fit border-2 border-on-surface dark:border-outline-variant bg-surface-container-lowest dark:bg-inverse-surface shadow-[4px_4px_0px_#111c2d] rounded-full hidden md:flex">
+<ul class="flex gap-6 items-center">
+<li><a class="text-secondary dark:text-secondary-fixed font-headline-sm text-headline-sm font-bold underline decoration-[4px] underline-offset-4" href="#">Home</a></li>
+<li><a class="text-on-surface dark:text-inverse-on-surface font-headline-sm text-headline-sm font-bold hover:text-secondary dark:hover:text-secondary-fixed hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">About</a></li>
+<li><a class="text-on-surface dark:text-inverse-on-surface font-headline-sm text-headline-sm font-bold hover:text-secondary dark:hover:text-secondary-fixed hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Portfolio</a></li>
+<li><a class="text-on-surface dark:text-inverse-on-surface font-headline-sm text-headline-sm font-bold hover:text-secondary dark:hover:text-secondary-fixed hover:-translate-y-0.5 transition-all cubic-bezier(0.34, 1.56, 0.64, 1)" href="#">Contact</a></li>
+</ul>
+<a class="ml-4 font-label-md text-label-md font-bold bg-primary text-on-primary px-6 py-3 rounded-full border-2 border-on-surface shadow-[4px_4px_0px_#111c2d] hover:shadow-[6px_6px_0px_#111c2d] active:shadow-[2px_2px_0px_#111c2d] hover:-translate-y-0.5 active:translate-x-[2px] active:translate-y-[2px] transition-all duration-300" href="#">Let's Talk</a>
+</nav>
+<!-- Mobile Nav (BottomNavBar logic for destinations - Simplified for brevity) -->
+<div class="md:hidden fixed bottom-0 w-full bg-surface-container-lowest border-t-2 border-on-surface z-50 flex justify-around p-4 shadow-[0_-4px_0px_#111c2d]">
+<a class="text-secondary font-bold flex flex-col items-center" href="#"><span class="material-symbols-outlined mb-1">home</span>Home</a>
+<a class="text-on-surface font-bold flex flex-col items-center" href="#"><span class="material-symbols-outlined mb-1">person</span>About</a>
+<a class="text-on-surface font-bold flex flex-col items-center" href="#"><span class="material-symbols-outlined mb-1">work</span>Portfolio</a>
+<a class="text-on-surface font-bold flex flex-col items-center" href="#"><span class="material-symbols-outlined mb-1">mail</span>Contact</a>
+</div>
+<!-- Main Content Canvas -->
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-section-gap pb-section-gap min-h-screen flex flex-col">
+<!-- Logo Anchor -->
+<header class="mb-12 md:mb-0 md:absolute md:top-6 md:left-6 z-40">
+<div class="font-headline-sm text-headline-sm font-black text-on-surface dark:text-inverse-on-surface border-2 border-on-surface dark:border-outline-variant px-3 py-1 rounded-xl shadow-[4px_4px_0px_#111c2d] inline-block bg-surface-container-lowest">
+                J
+            </div>
+</header>
+<!-- Hero Section -->
+<section class="flex-1 grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center relative mt-12 md:mt-24">
+<!-- Left Column: Typography & Action -->
+<div class="relative z-10 flex flex-col items-start gap-stack-md">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface leading-tight max-w-lg">
+                    I am Joanna.<br/>
+<span class="text-primary relative inline-block">
+                        Welcome to my world!
+                        <span class="absolute bottom-0 left-0 w-full h-4 bg-tertiary-fixed-dim -z-10 -rotate-2"></span>
+</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mt-4 border-l-4 border-secondary pl-4">
+                    Crafting digital experiences with a stable grid and wild decoration.
+                </p>
+<a class="mt-8 font-label-md text-label-md font-bold bg-secondary text-on-secondary px-8 py-4 rounded-full border-2 border-on-surface shadow-[4px_4px_0px_#111c2d] hover:shadow-[6px_6px_0px_#111c2d] active:shadow-[2px_2px_0px_#111c2d] hover:-translate-y-1 hover:scale-105 active:translate-x-[2px] active:translate-y-[2px] transition-all duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] inline-flex items-center gap-2" href="#contact">
+                    Contact Me
+                    <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</a>
+</div>
+<!-- Right Column: Geometric Collage (No Photos) -->
+<div class="relative h-[400px] md:h-[600px] w-full flex items-center justify-center -ml-4 md:ml-0 mt-12 md:mt-0 perspective-1000">
+<!-- Background Dot Grid Sticker -->
+<div class="absolute inset-0 right-10 top-10 w-3/4 h-3/4 dot-grid border-2 border-on-surface bg-surface-container-lowest rounded-xl shadow-[6px_6px_0px_#111c2d] transform rotate-3"></div>
+<!-- Large Primary Circle -->
+<div class="absolute right-0 top-20 w-48 h-48 md:w-64 md:h-64 bg-primary border-2 border-on-surface rounded-full shadow-[4px_4px_0px_#111c2d] mix-blend-multiply hover:-translate-y-2 hover:shadow-[8px_8px_0px_#111c2d] transition-all duration-500"></div>
+<!-- Secondary Blob -->
+<div class="absolute left-10 bottom-20 w-40 h-40 md:w-56 md:h-56 bg-secondary blob-shape border-2 border-on-surface shadow-[4px_4px_0px_#111c2d] mix-blend-multiply opacity-90"></div>
+<!-- Tertiary Rectangle/Sticker -->
+<div class="absolute right-20 bottom-10 w-32 h-40 bg-tertiary-fixed-dim border-2 border-on-surface shadow-[4px_4px_0px_#111c2d] transform -rotate-12 hover:rotate-0 transition-transform duration-300 flex items-center justify-center">
+<div class="w-full h-4 bg-on-surface my-2 mx-4 relative transform rotate-45"></div>
+<div class="w-full h-4 bg-on-surface my-2 mx-4 relative transform -rotate-45 absolute"></div>
+</div>
+<!-- Quaternary Pill -->
+<div class="absolute left-1/4 top-10 w-24 h-12 bg-inverse-primary border-2 border-on-surface rounded-full shadow-[4px_4px_0px_#111c2d] transform -rotate-6"></div>
+<!-- Decorative Squiggle via HTML/CSS shapes -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none">
+<svg class="w-full h-full text-on-surface drop-shadow-[2px_2px_0px_#111c2d]" fill="none" height="200" viewbox="0 0 200 200" width="200" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 100 C 50 20, 80 180, 110 100 C 140 20, 170 180, 200 100" stroke="currentColor" stroke-linecap="round" stroke-width="8"></path>
+</svg>
+</div>
+</div>
+</section>
+</main>
+<script>
+        // Remove CRT loader after animation
+        setTimeout(() => {
+            const loader = document.getElementById('crtLoader');
+            if(loader) {
+                loader.style.display = 'none';
+            }
+        }, 900);
+    </script>
+</body></html>
